@@ -6,7 +6,7 @@
 
 In this part, we will perform an ELT process using Kestra. This ELT workflow consists of:
 
-- *Extracting* data from the Green Taxi dataset available here: https://github.com/DataTalksClub/nyc-tlc-data/releases/tag/green/download
+- *Extracting* data from the  Taxi dataset available here: https://github.com/DataTalksClub/nyc-tlc-data/releases/tag/green/download
 - After that, we will perform the *load* process into a bucket. The dataset stored in the bucket will remain in its raw format.
 - Once the data is successfully uploaded to the bucket, it will be *transformed* in BigQuery, producing a final table that contains cleaned and transformed data.
 
@@ -207,7 +207,7 @@ pluginDefaults:
 
 ## Step 3: Creating Workflow Code for Orchestration, Scheduling, and Backfilling
 
-This workflow is designed to extract the Green Taxi Dataset for the year 2021 (January to July) from the following source:
+This workflow is designed to extract the Taxi Dataset for the year 2021 (January to July) from the following source:
 https://github.com/DataTalksClub/nyc-tlc-data/releases/tag/green/download
 
 The data is then loaded into a Google Cloud Storage bucket in its raw format and transformed using BigQuery.
@@ -472,7 +472,7 @@ triggers:
 
 Based on the executed workflow, several outputs will be generated. These include:
 
-A Google Cloud Storage bucket that stores the raw Green Taxi dataset files from January to July 2021.
+A Google Cloud Storage bucket that stores the raw Green and Yellow Taxi dataset files from January to July 2021.
 
 BigQuery tables for the same period, where each month produces:
 
@@ -482,4 +482,8 @@ BigQuery tables for the same period, where each month produces:
 
 ![alt text](image-1.png)
 
+![alt text](image-4.png)
+
 ![alt text](image-2.png)
+
+![alt text](image-3.png)
